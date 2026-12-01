@@ -93,7 +93,7 @@ async function main() {
     },
   });
   const server = await import(pathToFileURL(path.resolve(SSR_DIR, "entry-server.mjs")).href);
-  const { LISTINGS_SCRIPT_ID, NOT_FOUND_META, PAGE_META, RENT_PAGES, SITE_URL } = server;
+  const { LISTINGS_SCRIPT_ID, NOT_FOUND_META, PAGE_META, RENT_PAGES, SITE_URL, UNLISTED_PAGE_META } = server;
 
   let listings;
   try {
@@ -125,6 +125,10 @@ async function main() {
     ]),
   ];
 
+  // Shared by direct link only: rendered like any page, but noindex and left out of the sitemap
+  const unlisted = Object.entries(UNLISTED_PAGE_META);
+  const unlistedRoutes = new Set(unlisted.map(([route]) => route));
+
   const rentPageAt = new Map(
     [...RENT_PAGES, ...budgetPages].map((page) => [server.rentPath(page), page])
   );
@@ -142,7 +146,7 @@ async function main() {
       })),
     });
 
-  for (const [route, meta] of routes) {
+  for (const [route, meta] of [...routes, ...unlisted]) {
     // Google cuts titles off after about 60 characters and shows roughly 120-150 of a description
     if (meta.title.length > 60) {
       console.warn(`prerender: warning: ${route} title is ${meta.title.length} characters; keep to 60`);
@@ -157,7 +161,7 @@ async function main() {
     const html = pageHtml(template, {
       ...meta,
       url: `${SITE_URL}${route}`,
-      indexable: true,
+      indexable: !unlistedRoutes.has(route),
       appHtml: server.render(route, withListings ? listings : null),
       dataScript: withListings ? listingsScript : "",
       headExtra: [
@@ -196,7 +200,8 @@ async function main() {
   await writeFile(path.join(OUT_DIR, "sitemap.xml"), sitemap);
 
   console.log(
-    `prerender: wrote ${routes.length} pages (${budgetPages.length} budget pages), 404.html and sitemap.xml`
+    `prerender: wrote ${routes.length + unlisted.length} pages (${budgetPages.length} budget pages, ` +
+      `${unlisted.length} unlisted), 404.html and sitemap.xml`
   );
 }
 

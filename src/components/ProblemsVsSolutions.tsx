@@ -4,13 +4,13 @@ const comparisons = [
   {
     problem: {
       icon: UserX,
-      title: "Unreliable brokerage",
-      description: "Paying brokerage doesn't guarantee genuine listings, timely responses, or real assistance.",
+      title: "Unreliable service",
+      description: "Paying a hefty fee doesn't guarantee genuine listings, timely responses, or real assistance.",
     },
     solution: {
       icon: ShieldCheck,
-      title: "Trusted rental partner",
-      description: "Verified properties, transparent communication, and dedicated support throughout.",
+      title: "Trusted rental platform",
+      description: "AI-powered matching, verified properties, transparent communication and dedicated support throughout.",
     },
   },
   {
@@ -22,7 +22,7 @@ const comparisons = [
     solution: {
       icon: Home,
       title: "Verified properties",
-      description: "Every property is checked by our team for accurate info and genuine availability.",
+      description: "Every property is checked by our team, and our AI only ever recommends homes from that verified list.",
     },
   },
   {
@@ -41,12 +41,12 @@ const comparisons = [
     problem: {
       icon: MessageSquareOff,
       title: "Poor communication",
-      description: "Delays in responses from owners and brokers make renting stressful and unreliable.",
+      description: "Slow replies and missed follow-ups make renting stressful and unreliable.",
     },
     solution: {
       icon: Headphones,
-      title: "Dedicated assistance",
-      description: "Our team coordinates with owners and provides quick updates at every step of your rental journey.",
+      title: "Instant answers, any hour",
+      description: "Our AI assistant replies on WhatsApp straight away, day or night, and our team keeps you updated at every step.",
     },
   },
 ];

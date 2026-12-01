@@ -22,9 +22,9 @@ export const PAGE_META: Record<string, PageMeta> = {
       "Browse rental flats in Koramangala, BTM Layout, HSR Layout, Silk Board and nearby areas. Compare rents and amenities, then schedule a visit online.",
   },
   "/about": {
-    title: "About Zenant | Rental Brokerage in Bengaluru",
+    title: "About Zenant | AI-First Rental Platform in Bengaluru",
     description:
-      "Zenant is a rental brokerage in Bengaluru that helps tenants find homes and landlords find the right tenants, from first enquiry to move-in.",
+      "Zenant is an AI-first rental platform in Bengaluru that connects tenants with verified homes from owners and brokers, from first enquiry to move-in.",
   },
   "/contact": {
     title: "Contact Zenant | Rental Homes in Bengaluru",
@@ -46,9 +46,22 @@ export const PAGE_META: Record<string, PageMeta> = {
   ),
 };
 
+// Pages kept out of search: prerendered like the rest, but marked noindex and left out of the
+// sitemap. /how-we-leverage-ai is linked only from the homepage AI section.
+export const UNLISTED_PAGE_META: Record<string, PageMeta> = {
+  "/how-we-leverage-ai": {
+    title: "How We Leverage AI | Zenant",
+    description:
+      "Zenant is building the AI platform for rental brokers. See where AI runs our business today, where people step in, and where we are going next.",
+  },
+};
+
+export const isUnlistedPage = (path: string) => path in UNLISTED_PAGE_META;
+
 // Budget pages depend on the homes listed, so they're looked up rather than listed above
 export function pageMetaFor(path: string): PageMeta | undefined {
   if (PAGE_META[path]) return PAGE_META[path];
+  if (UNLISTED_PAGE_META[path]) return UNLISTED_PAGE_META[path];
   const page = path.startsWith("/rent/") ? findRentPage(path.slice("/rent/".length)) : undefined;
   return page && { title: page.title, description: page.description };
 }

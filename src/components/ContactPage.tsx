@@ -15,6 +15,14 @@ const contacts = [
     phone: "+91 63613 69764",
     whatsapp: "916361369764",
   },
+  {
+    label: "For Brokers",
+    description: "Are you a rental broker in Bengaluru? List your homes on the Zenant platform.",
+    // The owner team's line handles brokers too
+    phone: "+91 63613 69764",
+    whatsapp: "916361369764",
+    text: "Hi Zenant, I'm a rental broker in Bengaluru and would like to list my homes on your platform.",
+  },
 ];
 
 const registeredAddress = [
@@ -60,8 +68,8 @@ export function ContactPage() {
                 maxWidth: "36rem",
               }}
             >
-              Whether you're a tenant searching for your next home or a home
-              owner looking to list — reach out and we'll get back to you
+              Whether you're a tenant searching for your next home, a home
+              owner looking to list or a broker — reach out and we'll get back to you
               promptly.
             </p>
           </div>
@@ -79,7 +87,7 @@ export function ContactPage() {
                 display: "grid",
                 gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))",
                 gap: "2rem",
-                maxWidth: "56rem",
+                maxWidth: "72rem",
               }}
             >
               {contacts.map((contact) => (
@@ -142,7 +150,9 @@ export function ContactPage() {
 
                   {/* WhatsApp CTA */}
                   <a
-                    href={`https://wa.me/${contact.whatsapp}`}
+                    href={`https://wa.me/${contact.whatsapp}${
+                      "text" in contact ? `?text=${encodeURIComponent(contact.text)}` : ""
+                    }`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="font-lora"
@@ -173,7 +183,7 @@ export function ContactPage() {
                 borderRadius: "1.25rem",
                 padding: "2.5rem",
                 border: "1px solid rgba(59,47,47,0.1)",
-                maxWidth: "56rem",
+                maxWidth: "72rem",
                 marginTop: "2rem",
                 display: "flex",
                 flexWrap: "wrap",

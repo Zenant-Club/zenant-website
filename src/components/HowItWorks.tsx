@@ -4,20 +4,20 @@ const steps = [
   {
     number: "01",
     icon: MessageCircle,
-    title: "Message us on WhatsApp",
-    description: "Start a conversation with us on WhatsApp — quick, easy, and convenient.",
+    title: "Message our AI assistant on WhatsApp",
+    description: "It replies straight away, at any hour, so you're never left waiting for a callback.",
   },
   {
     number: "02",
     icon: ListChecks,
-    title: "Tell us your needs & budget",
-    description: "Share your preferences, budget, location, and must-haves. We'll understand exactly what you're looking for.",
+    title: "Tell it your needs & budget",
+    description: "Share your area, budget, home type and move-in date in your own words. The AI understands and only asks for what's missing.",
   },
   {
     number: "03",
     icon: Home,
     title: "Get shortlisted properties and schedule your visits",
-    description: "Receive verified properties that match your criteria and schedule visits at your convenience.",
+    description: "The AI shortlists verified homes by real commute time and books your visit. Our agent takes it from there.",
   },
 ];
 
@@ -29,7 +29,7 @@ export function HowItWorks() {
           How It Works in 3 Simple Steps
         </h2>
         <p className="font-lora text-lg text-[#3B2F2F]/70 text-center mb-16 max-w-2xl mx-auto">
-          From first chat to your dream home
+          From first chat to your dream home, powered by AI
         </p>
 
         {/* Desktop Timeline */}

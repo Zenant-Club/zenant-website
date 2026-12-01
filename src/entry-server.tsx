@@ -7,7 +7,7 @@ import { Property, setBuildListings } from "./components/exploreShared";
 
 export { HERO_IMAGE } from "./App";
 export { LISTINGS_SCRIPT_ID } from "./components/exploreShared";
-export { NOT_FOUND_META, PAGE_META, SITE_URL } from "./components/pageMeta";
+export { NOT_FOUND_META, PAGE_META, SITE_URL, UNLISTED_PAGE_META } from "./components/pageMeta";
 export {
   RENT_PAGES,
   budgetPagesFor,

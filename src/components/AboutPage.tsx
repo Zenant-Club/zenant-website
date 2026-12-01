@@ -66,10 +66,10 @@ export function AboutPage() {
             </h2>
             <div className="max-w-4xl">
               <p className="font-lora text-[#3B2F2F] text-xl leading-relaxed mb-6 opacity-90">
-                Zenant is an AI-first residential rental brokerage based in Bengaluru. We help people find homes they actually want to live in, and we help landlords fill them with the right tenants — without the chaos, the chasing, or the guesswork that usually comes with renting in this city.
+                Zenant is an AI-first rental platform based in Bengaluru. We connect people looking for a home with verified homes listed by owners and brokers, and we help them fill those homes with the right tenants — without the chaos, the chasing, or the guesswork that usually comes with renting in this city.
               </p>
               <p className="font-lora text-[#3B2F2F] text-xl leading-relaxed opacity-90">
-                We're a full-service brokerage, which means we don't just hand you a list and disappear. We stay with you across the entire journey: understanding what you're looking for, shortlisting the right properties, coordinating visits, and seeing you through to move-in day. Today we work across South Bengaluru — HSR, Koramangala, BTM, Madiwala, Silk Board, Teachers Colony, and ITI Layout — with plans to grow well beyond it.
+                We're a full-service platform, which means we don't just hand you a list and disappear. We stay with you across the entire journey: understanding what you're looking for, shortlisting the right properties, coordinating visits, and seeing you through to move-in day. Today we work across South Bengaluru — HSR, Koramangala, BTM, Madiwala, Silk Board, Teachers Colony, and ITI Layout — with plans to grow well beyond it.
               </p>
             </div>
           </div>
@@ -143,7 +143,7 @@ export function AboutPage() {
                   Technology does the chasing, people do the caring.
                 </h3>
                 <p className="font-lora text-[#3B2F2F] text-lg leading-relaxed opacity-80">
-                  Our AI assistant, Zen, handles over 100 enquiries a day on WhatsApp — answering instantly, qualifying needs, and making sure no one falls through the cracks. That frees our agents to do the part that can't be automated: understanding people and closing the right match.
+                  Our AI assistant handles over 100 enquiries a day on WhatsApp — answering instantly, qualifying needs, and making sure no one falls through the cracks. That frees our agents to do the part that can't be automated: understanding people and closing the right match.
                 </p>
               </div>
 
@@ -152,10 +152,10 @@ export function AboutPage() {
                 style={{ padding: "1.75rem" }}
               >
                 <h3 className="font-heading text-2xl text-[#3B2F2F] font-bold mb-4">
-                  We work for both sides.
+                  We work for everyone on the platform.
                 </h3>
                 <p className="font-lora text-[#3B2F2F] text-lg leading-relaxed opacity-80">
-                  Tenants get an advocate who's actually looking out for them. Landlords get reliable inventory marketing, qualified tenants, and a partner focused on long, low-friction tenancies — not just a quick deal.
+                  Tenants get an advocate who's actually looking out for them. Owners and brokers get their homes in front of serious renters, qualified tenants, and a partner focused on long, low-friction tenancies — not just a quick deal.
                 </p>
               </div>
 

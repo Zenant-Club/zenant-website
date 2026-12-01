@@ -15,7 +15,7 @@ const benefits = [
     icon: Megaphone,
     title: "Seen by people ready to rent",
     description:
-      "We list your home on zenant.club and share it with the renters who message us every day. Zen, our WhatsApp assistant, handles over 100 rental enquiries a day.",
+      "We list your home on zenant.club and share it with the renters who message us every day. Our AI assistant on WhatsApp handles over 100 rental enquiries a day.",
   },
   {
     icon: UserCheck,

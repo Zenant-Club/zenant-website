@@ -51,8 +51,8 @@ export function Hero({ backgroundImage }: HeroProps) {
               lineHeight: "1.7"
             }}
           >
-            Chat with us on WhatsApp and get personalized property
-            recommendations, verified listings and transparent process.
+            Chat with our AI assistant on WhatsApp and get personalised
+            recommendations from verified listings, matched to your budget and commute.
           </p>
           <Link
             to="/explore"

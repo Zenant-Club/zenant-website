@@ -16,9 +16,11 @@ import { CareersPage } from "./components/CareersPage";
 import { AboutPage } from "./components/AboutPage";
 import { ContactPage } from "./components/ContactPage";
 import { OwnersPage } from "./components/OwnersPage";
+import { LeverageAiPage } from "./components/LeverageAiPage";
+import { AiAdvantage } from "./components/AiAdvantage";
 import { FinalCTA } from "./components/FinalCTA";
 import { Footer } from "./components/Footer";
-import { NOT_FOUND_META, SITE_URL, pageMetaFor } from "./components/pageMeta";
+import { NOT_FOUND_META, SITE_URL, isUnlistedPage, pageMetaFor } from "./components/pageMeta";
 import { findRentPage } from "./components/rentPages";
 
 // The homepage's main image; the build also preloads it (scripts/prerender.mjs)
@@ -30,6 +32,7 @@ function HomePage() {
       <Hero backgroundImage={HERO_IMAGE} />
       <ProblemsVsSolutions />
       <HowItWorks />
+      <AiAdvantage />
       <BrowseByArea />
       <PropertiesGallery />
       <Testimonials />
@@ -112,7 +115,8 @@ const metaTag = (key: "name" | "property", name: string) => () => {
   return tag;
 };
 
-// Title, description and canonical URL for the current route; unknown paths are kept out of search
+// Title, description and canonical URL for the current route; unknown and unlisted paths are kept
+// out of search
 function PageMeta() {
   const { pathname } = useLocation();
 
@@ -127,7 +131,7 @@ function PageMeta() {
     setHeadTag('meta[property="og:title"]', metaTag("property", "og:title"), "content", title);
     setHeadTag('meta[property="og:description"]', metaTag("property", "og:description"), "content", description);
     setHeadTag('meta[property="og:url"]', metaTag("property", "og:url"), "content", url);
-    setHeadTag('meta[name="robots"]', metaTag("name", "robots"), "content", meta ? "index, follow" : "noindex");
+    setHeadTag('meta[name="robots"]', metaTag("name", "robots"), "content", meta && !isUnlistedPage(path) ? "index, follow" : "noindex");
     setHeadTag(
       'link[rel="canonical"]',
       () => {
@@ -156,6 +160,8 @@ function App() {
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/careers" element={<CareersPage />} />
         <Route path="/owners" element={<OwnersPage />} />
+        {/* Kept out of search; linked only from the homepage AI section */}
+        <Route path="/how-we-leverage-ai" element={<LeverageAiPage />} />
         <Route path="/rent/:slug" element={<RentPageRoute />} />
         <Route path="*" element={<NotFoundPage />} />
       </Routes>
