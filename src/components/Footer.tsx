@@ -103,6 +103,31 @@ export function Footer() {
           </ul>
         </div>
 
+        {/* Incubator */}
+        <div
+          className="border-t border-white/10 pt-8 mb-8 flex items-center justify-center gap-4"
+          style={{ flexWrap: "wrap" }}
+        >
+          <span className="font-lora text-white/60 text-sm">Incubated by</span>
+          <a
+            href="https://mesaschool.co/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Mesa School of Business"
+            style={{ display: "inline-flex" }}
+          >
+            {/* White logo with a transparent background, made from Mesa's own image (mesaschool.co) */}
+            <img
+              src="/partners/mesa-logo.png"
+              alt="Mesa School of Business"
+              width={115}
+              height={40}
+              loading="lazy"
+              style={{ height: "40px", width: "auto" }}
+            />
+          </a>
+        </div>
+
         {/* Bottom Bar */}
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="font-lora text-white/60 text-sm">
