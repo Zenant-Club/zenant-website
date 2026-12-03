@@ -108,7 +108,9 @@ export function Footer() {
           className="border-t border-white/10 pt-8 mb-8 flex items-center justify-center gap-4"
           style={{ flexWrap: "wrap" }}
         >
-          <span className="font-lora text-white/60 text-sm">Incubated by</span>
+          <span className="font-lora text-white/60" style={{ fontSize: "1.125rem" }}>
+            Incubated by
+          </span>
           <a
             href="https://mesaschool.co/"
             target="_blank"
