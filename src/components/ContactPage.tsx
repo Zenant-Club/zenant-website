@@ -26,9 +26,9 @@ const contacts = [
 ];
 
 const registeredAddress = [
-  "Plot No. 41, Block 41, Ambazari",
-  "Verma Layout, Nagpur",
-  "Maharashtra – 440010",
+  "Salarpuria Symbiosis, Arekere Village",
+  "Bannerghatta Rd, Begur Hobli",
+  "Bengaluru, Karnataka 560076",
 ];
 
 export function ContactPage() {
