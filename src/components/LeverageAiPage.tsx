@@ -9,6 +9,7 @@ import {
   MapPinned,
   MessageCircle,
   Phone,
+  PhoneCall,
   Quote,
   RefreshCw,
   ShieldCheck,
@@ -93,6 +94,15 @@ const uses: Use[] = [
     title: "AI that makes our ads smarter",
     description:
       "Every lead, qualified lead, booked visit and closed deal is reported back to Meta, so our ads learn to find renters who actually move in, not just people who click.",
+  },
+  {
+    // "Ram", the Truffl voice agent (api/ram_tools.py in zenant-brainback). It calls renters, so
+    // write "it calls you" rather than "call our AI" unless it gets a number people can ring.
+    icon: PhoneCall,
+    title: "AI that talks on the phone",
+    highlight: "Live every day",
+    description:
+      "Our AI voice agent calls renters, asks for their area, home type, budget and move-in date, and answers questions from our own list of homes. It sends photos on WhatsApp during the call and takes visit requests.",
   },
 ];
 

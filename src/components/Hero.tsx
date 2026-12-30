@@ -51,7 +51,7 @@ export function Hero({ backgroundImage }: HeroProps) {
               lineHeight: "1.7"
             }}
           >
-            Chat with our AI assistant on WhatsApp and get personalised
+            Chat on WhatsApp or hop on a call with our AI assistant for personalised
             recommendations from verified listings, matched to your budget and commute.
           </p>
           <Link

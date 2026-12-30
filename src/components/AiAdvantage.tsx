@@ -10,7 +10,7 @@ const points = [
     icon: MessageCircle,
     title: "Instant replies, day or night",
     description:
-      "Our AI assistant answers you on WhatsApp straight away, at any hour, so you're never left waiting for a callback.",
+      "Our AI assistant answers you on WhatsApp straight away, at any hour. Our AI voice agent can also call you and send photos while you talk.",
   },
   {
     icon: Sparkles,
