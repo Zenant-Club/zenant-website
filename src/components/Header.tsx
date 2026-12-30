@@ -8,6 +8,7 @@ const NAV_LINKS = [
   { label: "Home", to: "/#home" },
   { label: "Explore", to: "/explore" },
   { label: "About", to: "/about" },
+  { label: "Our Team", to: "/team" },
   { label: "Contact", to: "/contact" },
   { label: "Careers", to: "/careers" },
 ];
@@ -42,14 +43,13 @@ export function Header() {
         </Link>
 
         {/* Desktop Navigation */}
-        <nav className="hidden md:flex items-center gap-8">
+        <nav className="site-nav hidden md:flex items-center">
           {NAV_LINKS.map(({ label, to }, index) => (
             <Fragment key={to}>
-              {index > 0 && <span className="text-[#3B2F2F]/30">•</span>}
+              {index > 0 && <span className="site-nav__dot text-[#3B2F2F]/30">•</span>}
               <Link
                 to={to}
                 className="font-lora text-[#3B2F2F] hover:text-[#A04E3C] transition-colors"
-                style={{ fontSize: "1.125rem" }}
               >
                 {label}
               </Link>

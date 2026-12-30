@@ -8,6 +8,7 @@ import "./styles/explorePage.css";
 import "./styles/customUtils.css";
 import "./styles/ownersPage.css";
 import "./styles/aiPages.css";
+import "./styles/teamPage.css";
 
 const root = document.getElementById("root")!;
 const app = (

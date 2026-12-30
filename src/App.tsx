@@ -18,6 +18,7 @@ import { ContactPage } from "./components/ContactPage";
 import { OwnersPage } from "./components/OwnersPage";
 import { LeverageAiPage } from "./components/LeverageAiPage";
 import { AiAdvantage } from "./components/AiAdvantage";
+import { TeamPage } from "./components/TeamPage";
 import { FinalCTA } from "./components/FinalCTA";
 import { Footer } from "./components/Footer";
 import { NOT_FOUND_META, SITE_URL, isUnlistedPage, pageMetaFor } from "./components/pageMeta";
@@ -157,6 +158,7 @@ function App() {
         <Route path="/" element={<HomePage />} />
         <Route path="/explore" element={<ExplorePage />} />
         <Route path="/about" element={<AboutPage />} />
+        <Route path="/team" element={<TeamPage />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/careers" element={<CareersPage />} />
         <Route path="/owners" element={<OwnersPage />} />

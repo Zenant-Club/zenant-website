@@ -64,3 +64,33 @@
 /* Footer "Popular searches" tag lists */
 .footer-tags { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; }
 .footer-tags li { white-space: nowrap; }
+
+/* Desktop menu (src/components/Header.tsx). Six links, the logo and the button don't fit at full
+   size on a laptop, so the links tighten and the dots drop out below 1360px. */
+.site-nav {
+  gap: 1rem;
+  font-size: 1rem;
+  white-space: nowrap;
+}
+
+.site-nav__dot {
+  display: none;
+}
+
+@media (width >= 64rem) {
+  .site-nav {
+    gap: 1.75rem;
+    font-size: 1.0625rem;
+  }
+}
+
+@media (width >= 85rem) {
+  .site-nav {
+    gap: 1.5rem;
+    font-size: 1.125rem;
+  }
+
+  .site-nav__dot {
+    display: inline;
+  }
+}

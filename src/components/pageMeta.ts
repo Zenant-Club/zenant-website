@@ -26,6 +26,11 @@ export const PAGE_META: Record<string, PageMeta> = {
     description:
       "Zenant is an AI-first rental platform in Bengaluru that connects tenants with verified homes from owners and brokers, from first enquiry to move-in.",
   },
+  "/team": {
+    title: "Our Team | Zenant",
+    description:
+      "Meet the team behind Zenant, the AI-first rental platform in Bengaluru, building tech that makes renting simpler for renters, owners and brokers.",
+  },
   "/contact": {
     title: "Contact Zenant | Rental Homes in Bengaluru",
     description:

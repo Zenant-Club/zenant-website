@@ -37,6 +37,11 @@ export function Footer() {
                 </a>
               </li>
               <li>
+                <a href="/team" className="hover:text-[#A04E3C] transition-colors">
+                  Our Team
+                </a>
+              </li>
+              <li>
                 <a href="/contact" className="hover:text-[#A04E3C] transition-colors">
                   Contact
                 </a>

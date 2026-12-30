@@ -1,4 +1,5 @@
-import { MessageCircle } from "lucide-react";
+import { ArrowRight, MessageCircle } from "lucide-react";
+import { Link } from "react-router-dom";
 import { Footer } from "./Footer";
 import { FloatingWhatsApp } from "./FloatingWhatsApp";
 
@@ -71,6 +72,10 @@ export function AboutPage() {
               <p className="font-lora text-[#3B2F2F] text-xl leading-relaxed opacity-90">
                 We're a full-service platform, which means we don't just hand you a list and disappear. We stay with you across the entire journey: understanding what you're looking for, shortlisting the right properties, coordinating visits, and seeing you through to move-in day. Today we work across South Bengaluru — HSR, Koramangala, BTM, Madiwala, Silk Board, Teachers Colony, and ITI Layout — with plans to grow well beyond it.
               </p>
+              <Link to="/team" className="team-cta team-cta--solid font-lora">
+                Meet our team
+                <ArrowRight className="w-5 h-5" aria-hidden="true" />
+              </Link>
             </div>
           </div>
         </section>
